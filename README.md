@@ -1,7 +1,5 @@
 # Gustavo |-/
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=2](https://capsule-render.vercel.app/api?type=rect\&color=0d0d0d\&height=2)" width="100%" /> \</p>
-
 \<p align="center">   \<strong>ESTUDANTE DE ENGENHARIA DE SOFTWARE\</strong> \</p>
 
 \<p align="center">   Desenvolvedor em formação, estudando e desenvolvendo projetos na área de tecnologia. \</p>
@@ -17,7 +15,7 @@
 
 ### Tecnologias
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cs,js,mysql,html,css&theme=dark](https://skillicons.dev/icons?i=cs,js,mysql,html,css\&theme=dark)" /> \</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cs,js,mysql,html,css&theme=dark](https://skillicons.dev/icons?i=cs,js,mysql,html,css\&theme=dark)" alt="C#, JavaScript, MySQL, HTML e CSS" /> \</p>
 
 ### Projetos
 
@@ -30,8 +28,8 @@
 ### Estatísticas
 
 \<p align="center">
-&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=gustavo-null&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b0b0b0&icon_color=ffffff&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=gustavo-null\&show_icons=true\&hide_border=true\&bg_color=0d0d0d\&title_color=ffffff\&text_color=b0b0b0\&icon_color=ffffff\&include_all_commits=true)" />
-&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo-null&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b0b0b0](https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo-null\&layout=compact\&hide_border=true\&bg_color=0d0d0d\&title_color=ffffff\&text_color=b0b0b0)" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=gustavo-null&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b0b0b0&icon_color=ffffff](https://github-readme-stats.vercel.app/api?username=gustavo-null\&show_icons=true\&hide_border=true\&bg_color=0d0d0d\&title_color=ffffff\&text_color=b0b0b0\&icon_color=ffffff)" height="160" alt="Estatísticas do GitHub" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo-null&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b0b0b0](https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo-null\&layout=compact\&hide_border=true\&bg_color=0d0d0d\&title_color=ffffff\&text_color=b0b0b0)" height="160" alt="Linguagens mais utilizadas" />
 \</p>
 
 ---
