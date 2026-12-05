@@ -1,9 +1,9 @@
 
-# Gustavo |-/
-
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Banner de Gustavo" />
+  <img src="./banner.png" width="100%" alt="Gustavo - Estudante de Engenharia de Software" />
 </p>
+
+---
 
 ### Sobre mim
 
