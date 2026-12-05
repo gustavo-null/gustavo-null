@@ -1,17 +1,9 @@
 
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Banner gótico do perfil" />
-</p>
+# Gustavo |-/
 
 <p align="center">
-  <strong>ESTUDANTE DE ENGENHARIA DE SOFTWARE</strong>
+  <img src="./banner.png" width="100%" alt="Banner de Gustavo" />
 </p>
-
-<p align="center">
-  Desenvolvedor em formação, estudando e desenvolvendo projetos na área de tecnologia.
-</p>
-
----
 
 ### Sobre mim
 
