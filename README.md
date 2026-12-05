@@ -29,7 +29,10 @@
 
 ### Estatísticas
 
-\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=gustavo-null&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b0b0b0&icon_color=ffffff&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=gustavo-null\&show_icons=true\&hide_border=true\&bg_color=0d0d0d\&title_color=ffffff\&text_color=b0b0b0\&icon_color=ffffff\&include_all_commits=true)" />   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo-null&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b0b0b0](https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo-null\&layout=compact\&hide_border=true\&bg_color=0d0d0d\&title_color=ffffff\&text_color=b0b0b0)" /> \</p>
+\<p align="center">
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=gustavo-null&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b0b0b0&icon_color=ffffff&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=gustavo-null\&show_icons=true\&hide_border=true\&bg_color=0d0d0d\&title_color=ffffff\&text_color=b0b0b0\&icon_color=ffffff\&include_all_commits=true)" />
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo-null&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b0b0b0](https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo-null\&layout=compact\&hide_border=true\&bg_color=0d0d0d\&title_color=ffffff\&text_color=b0b0b0)" />
+\</p>
 
 ---
 
