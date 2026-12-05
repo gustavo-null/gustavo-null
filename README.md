@@ -1,16 +1,9 @@
 
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Gustavo - Estudante de Engenharia de Software" />
+  <img src="./about.svg" width="100%" alt="Sobre mim" />
 </p>
 
 ---
-
-### Sobre mim
-
-- 🎓 Estudante de Engenharia de Software
-- 💻 Estudando desenvolvimento de software e programação
-- 🛠️ Desenvolvendo projetos pessoais e acadêmicos
-- 📚 Sempre buscando aprender novas tecnologias
 
 ### Tecnologias
 
