@@ -2,6 +2,10 @@
 # Gustavo |-/
 
 <p align="center">
+  <img src="./banner-v.png.png" width="100%" alt="Banner gótico do perfil" />
+</p>
+
+<p align="center">
   <strong>ESTUDANTE DE ENGENHARIA DE SOFTWARE</strong>
 </p>
 
@@ -21,16 +25,8 @@
 ### Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,js,mysql,html,css&theme=dark" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=cs,js,mysql,html,css&theme=dark" alt="C#, JavaScript, MySQL, HTML e CSS" />
 </p>
-
-### Projetos
-
-| Projeto | Descrição |
-| :--- | :--- |
-| [Mercado-Controle](https://github.com/gustavo-null/Mercado-Controle) | Sistema de controle de estoque em JavaScript. |
-| [Nocturne-archive](https://github.com/gustavo-null/Nocturne-archive) | Página sobre compositores do período Romântico em HTML e CSS. |
-| [Logica-de-biblioteca-em-C](https://github.com/gustavo-null/Logica-de-biblioteca-em-C) | Projeto de lógica de programação em C. |
 
 ### Estatísticas
 
