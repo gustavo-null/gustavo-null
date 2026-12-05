@@ -1,8 +1,6 @@
 
-# Gustavo |-/
-
 <p align="center">
-  <img src="./banner-v.png.png" width="100%" alt="Banner gótico do perfil" />
+  <img src="./banner.png" width="100%" alt="Banner gótico do perfil" />
 </p>
 
 <p align="center">
