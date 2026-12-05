@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./about(1).svg" width="100%" alt="Sobre mim" />
+  <img src="./about(2).svg" width="100%" alt="Sobre mim" />
 </p>
 
 ---
