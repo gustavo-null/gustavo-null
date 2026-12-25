@@ -11,6 +11,20 @@
   <img src="https://skillicons.dev/icons?i=cs,js,mysql,html,css&theme=dark" alt="C#, JavaScript, MySQL, HTML e CSS" />
 </p>
 
+### Projetos
+
+<p align="center">
+  <a href="https://github.com/gustavo-null/Mercado-controle-web">
+    <img src="./assets/mercado-controle.svg" width="100%" alt="Mercado &amp; Controle — estudo de caso" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gustavo-null/ApplyLog">
+    <img src="./assets/applylog.svg" width="100%" alt="ApplyLog — estudo de caso (em desenvolvimento)" />
+  </a>
+</p>
+
 ### Estatísticas
 
 <p align="center">

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img">
+<title>applylog — estudo de caso</title>
+<rect x="1" y="1" width="758" height="298" rx="15" fill="#101014" stroke="#8f233e" stroke-width="2"/>
+<path d="M2 48H758" stroke="#542331"/>
+<circle cx="23" cy="24" r="5" fill="#dc143c"/>
+<circle cx="42" cy="24" r="5" fill="#8f233e"/>
+<circle cx="61" cy="24" r="5" fill="#50232f"/>
+<text x="90" y="30" font-family="monospace" font-size="17" fill="#b8b5bd">case · applylog</text>
+<rect x="545" y="11" width="198" height="26" rx="13" fill="#25141c" stroke="#8f233e"/>
+<text x="644" y="28" text-anchor="middle" font-family="monospace" font-size="12" fill="#ef7891">EM DESENVOLVIMENTO</text>
+<path d="M29 87V238" stroke="#773044" stroke-width="2" stroke-dasharray="3 6"/>
+<circle cx="29" cy="86" r="10" fill="#a82344"/>
+<path d="M24 86l3 3 7 -7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="79" font-family="monospace" font-size="15" fill="#ef7891">// problema</text>
+<text x="52" y="104" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#e5e3e8">Dificuldade em organizar candidaturas e processos seletivos.</text>
+<circle cx="29" cy="155" r="10" fill="#a82344"/>
+<path d="M24 155l3 3 7 -7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="148" font-family="monospace" font-size="15" fill="#ef7891">// solução</text>
+<text x="52" y="173" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#e5e3e8">Aplicação web com C#, ASP.NET Core, EF Core e MySQL.</text>
+<circle cx="29" cy="224" r="10" fill="#a82344"/>
+<path d="M24 224l3 3 7 -7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="217" font-family="monospace" font-size="15" fill="#ef7891">// resultado esperado</text>
+<text x="52" y="242" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#e5e3e8">Centralizar candidaturas, empresas e etapas</text>
+<text x="52" y="264" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#e5e3e8">dos processos seletivos em uma única plataforma.</text>
+</svg>
