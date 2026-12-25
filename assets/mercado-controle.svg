@@ -1,25 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img">
-<title>mercado-controle-web — estudo de caso</title>
-<rect x="1" y="1" width="758" height="298" rx="15" fill="#101014" stroke="#8f233e" stroke-width="2"/>
-<path d="M2 48H758" stroke="#542331"/>
-<circle cx="23" cy="24" r="5" fill="#dc143c"/>
-<circle cx="42" cy="24" r="5" fill="#8f233e"/>
-<circle cx="61" cy="24" r="5" fill="#50232f"/>
-<text x="90" y="30" font-family="monospace" font-size="17" fill="#b8b5bd">case · mercado-controle-web</text>
-<rect x="545" y="11" width="198" height="26" rx="13" fill="#25141c" stroke="#8f233e"/>
-<text x="644" y="28" text-anchor="middle" font-family="monospace" font-size="12" fill="#ef7891">CONCLUÍDO</text>
-<path d="M29 87V238" stroke="#773044" stroke-width="2" stroke-dasharray="3 6"/>
-<circle cx="29" cy="86" r="10" fill="#a82344"/>
-<path d="M24 86l3 3 7 -7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="52" y="79" font-family="monospace" font-size="15" fill="#ef7891">// problema</text>
-<text x="52" y="104" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#e5e3e8">Dificuldade em gerenciar estoque e vendas.</text>
-<circle cx="29" cy="155" r="10" fill="#a82344"/>
-<path d="M24 155l3 3 7 -7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="52" y="148" font-family="monospace" font-size="15" fill="#ef7891">// solução</text>
-<text x="52" y="173" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#e5e3e8">Sistema full stack com Node.js, Express e MySQL.</text>
-<circle cx="29" cy="224" r="10" fill="#a82344"/>
-<path d="M24 224l3 3 7 -7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="52" y="217" font-family="monospace" font-size="15" fill="#ef7891">// resultado</text>
-<text x="52" y="242" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#e5e3e8">CRUD de produtos, estoque, vendas simuladas</text>
-<text x="52" y="264" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#e5e3e8">e relatórios integrados em um sistema funcional.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" role="img" aria-labelledby="title desc">
+  <title id="title">Mercado &amp; Controle</title>
+  <desc id="desc">Sistema de gerenciamento de estoque, produtos, vendas e relatórios. Tecnologias: JavaScript, Node.js, Express, MySQL. CONCLUÍDO.</desc>
+  <defs>
+    <clipPath id="card"><rect x="1" y="1" width="758" height="258" rx="13"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="758" height="258" rx="13" fill="#101014" stroke="#473039"/>
+  <g clip-path="url(#card)">
+    <path d="M30 26V235" stroke="#B52B46" stroke-width="3"/>
+    <path d="M550 1L760 211M595 1L760 166M640 1L760 121" stroke="#762337" stroke-opacity=".2"/>
+    <g fill="none" stroke="#C3445A" stroke-width="1.5" opacity=".6">
+      <path d="M678 49L720 91L678 133L636 91Z"/>
+      <path d="M678 62L707 91L678 120L649 91Z"/>
+      <path d="M678 49V133M636 91H720"/>
+    </g>
+  </g>
+  <text x="53" y="43" font-family="monospace" font-size="13" fill="#D17A89" letter-spacing="2">DESENVOLVIMENTO FULL STACK</text>
+  <text x="49" y="99" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#F2EDF0">Mercado &amp; Controle</text>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#A6A0AB">
+    <text x="53" y="136">Sistema de gerenciamento de estoque,</text>
+    <text x="53" y="160">produtos, vendas e relatórios.</text>
+  </g>
+  <path d="M53 184H706" stroke="#33262F"/>
+    <g transform="translate(53,204)">
+      <rect width="100" height="30" rx="5" fill="#221B23" stroke="#48313D"/>
+      <text x="50" y="19" text-anchor="middle" font-family="monospace" font-size="13" fill="#D5C6CE">JavaScript</text>
+    </g>
+    <g transform="translate(163,204)">
+      <rect width="83" height="30" rx="5" fill="#221B23" stroke="#48313D"/>
+      <text x="41.5" y="19" text-anchor="middle" font-family="monospace" font-size="13" fill="#D5C6CE">Node.js</text>
+    </g>
+    <g transform="translate(256,204)">
+      <rect width="85" height="30" rx="5" fill="#221B23" stroke="#48313D"/>
+      <text x="42.5" y="19" text-anchor="middle" font-family="monospace" font-size="13" fill="#D5C6CE">Express</text>
+    </g>
+    <g transform="translate(351,204)">
+      <rect width="75" height="30" rx="5" fill="#221B23" stroke="#48313D"/>
+      <text x="37.5" y="19" text-anchor="middle" font-family="monospace" font-size="13" fill="#D5C6CE">MySQL</text>
+    </g>
+  <circle cx="605" cy="219" r="4" fill="#A4B5A4"/>
+  <text x="618" y="224" font-family="monospace" font-size="12" fill="#B9BCB8">CONCLUÍDO</text>
 </svg>
