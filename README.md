@@ -5,8 +5,8 @@
 ### Projetos
 
 <p align="center">
-  <a href="https://github.com/gustavo-null/ApplyLog"><img src="./assets/amethyst-applylog.svg" width="49%" alt="ApplyLog — abrir repositório" /></a>
-  <a href="https://github.com/gustavo-null/Mercado-controle-web"><img src="./assets/amethyst-mercado.svg" width="49%" alt="Mercado &amp; Controle — abrir repositório" /></a>
+  <a href="https://github.com/gustavo-null/ApplyLog"><img src="./assets/amethyst-applylog-v2.svg" width="49%" alt="ApplyLog — gestão de candidaturas, acompanhamento de etapas, API REST, CRUD, filtros e validação. C#, ASP.NET Core, EF Core e MySQL. Projeto em desenvolvimento. Abrir repositório." /></a>
+  <a href="https://github.com/gustavo-null/Mercado-controle-web"><img src="./assets/amethyst-mercado-v2.svg" width="49%" alt="Mercado &amp; Controle — sistema de estoque e vendas. Minha atuação: API REST, CRUD, MySQL, busca, controle de estoque e carrinho de vendas. Node.js, Express, JavaScript e MySQL. Projeto acadêmico em equipe. Abrir repositório." /></a>
 </p>
 
 ### Estatísticas
