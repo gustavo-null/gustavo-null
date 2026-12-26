@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="./assets/amethyst-engineering.svg" width="100%" alt="Gustavo — estudante de Engenharia de Software, Full Stack em formação com foco em C#, .NET e APIs REST. Trilha de desenvolvimento, stack, arquitetura Web, requisições HTTP, Git e projetos." />
+  <img src="./assets/amethyst-engineering-v2.svg" width="100%" alt="Gustavo — estudante de Engenharia de Software, Full Stack em formação com foco em C#, .NET e APIs REST. Trilha de desenvolvimento, stack, arquitetura Web, requisições HTTP e Git." />
 </p>
 
+### Projetos
+
 <p align="center">
-  <a href="https://github.com/gustavo-null/ApplyLog">ApplyLog</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/gustavo-null/Mercado-controle-web">Mercado &amp; Controle</a>
+  <a href="https://github.com/gustavo-null/ApplyLog"><img src="./assets/amethyst-applylog.svg" width="49%" alt="ApplyLog — abrir repositório" /></a>
+  <a href="https://github.com/gustavo-null/Mercado-controle-web"><img src="./assets/amethyst-mercado.svg" width="49%" alt="Mercado &amp; Controle — abrir repositório" /></a>
 </p>
 
 ### Estatísticas
