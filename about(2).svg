@@ -26,8 +26,8 @@
   <text x="400" y="28" fill="#aa0000" font-family="ui-monospace, monospace" font-size="11" text-anchor="middle">~ / about.md</text>
   <g class="ln0" transform="translate(40 68)"><text fill="#515151">$</text><text x="20" fill="#a0a0ad">cat ~/about.md</text></g>
   <g class="ln1" transform="translate(40 112)"><text fill="#aa0000"># </text><text x="22" fill="#a0a0ad">Hi, I&apos;m Gustavo</text></g>
-  <g class="ln2" transform="translate(40 134)"><text fill="#515151">&gt;</text><text x="20" fill="#a0a0ad">Desenvolvedor em formação, interessado em criar projetos, explorar tecnologias e</text></g>
-  <g class="ln3" transform="translate(40 156)"><text fill="#515151">&gt;</text><text x="20" fill="#a0a0ad">aprimorar minhas habilidades em programação.</text></g>
+  <g class="ln2" transform="translate(40 134)"><text fill="#515151">&gt;</text><text x="20" fill="#a0a0ad">Desenvolvedor Full Stack em formação, com foco em C#, .NET</text></g>
+  <g class="ln3" transform="translate(40 156)"><text fill="#515151">&gt;</text><text x="20" fill="#a0a0ad">e desenvolvimento de APIs REST.</text></g>
   <g class="ln4" transform="translate(40 200)"><text fill="#aa0000"># </text><text x="22" fill="#a0a0ad">tags</text></g>
   <g class="ln5" transform="translate(40 222)"><text fill="#aa0000">[ Estudante de engenharia de software ]  [ Unijaguaribe ]  [ Aracati, CE ]</text></g>
   <g class="ln6" transform="translate(40 266)"><text fill="#515151">$</text><rect x="20" y="-7" width="9" height="14" fill="#a0a0ad" style="animation: blink 1s steps(1) infinite" /></g>
