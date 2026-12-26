@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/crimson-engineering.svg" width="100%" alt="Gustavo — estudante de Engenharia de Software, Full Stack em formação com foco em C#, .NET e APIs REST. Trilha de desenvolvimento, stack, arquitetura Web, execução de C#, requisições HTTP, Git e projetos." />
+  <img src="./assets/crimson-engineering.svg" width="100%" alt="Gustavo — estudante de Engenharia de Software, Full Stack em formação com foco em C#, .NET e APIs REST. Trilha de desenvolvimento, stack, arquitetura Web, requisições HTTP, Git e projetos." />
 </p>
 
 <p align="center">
