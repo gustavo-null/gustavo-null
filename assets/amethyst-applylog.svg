@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="100" viewBox="0 0 370 100" role="img" aria-labelledby="title desc">
+<title id="title">ApplyLog</title><desc id="desc">Gestão de candidaturas — C# · ASP.NET Core · MySQL</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101016"/><stop offset="1" stop-color="#100c15"/></linearGradient></defs>
+<rect x=".5" y=".5" width="369" height="99" rx="10" fill="url(#bg)" stroke="#30263a"/>
+<g font-family="Consolas, 'Liberation Mono', monospace">
+<text x="16" y="29" font-size="17" font-weight="600" fill="#f1edf1">ApplyLog</text>
+<text x="16" y="51" font-size="12" fill="#a09aa4">Gestão de candidaturas</text>
+<text x="16" y="76" font-size="12" fill="#9670d3">C# · ASP.NET Core · MySQL</text>
+</g>
+<path d="M340 27 L352 15 M343 15 H352 V24" stroke="#9670d3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
